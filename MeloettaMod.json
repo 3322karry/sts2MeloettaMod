@@ -1,0 +1,17 @@
+{
+  "id": "MeloettaMod",
+  "name": "Meloetta Mod (Beta)",
+  "author": "LampyStar_灯星兰",
+  "description": "[Beta] A Slay the Spire 2 mod featuring Meloetta, the Melody Pokemon. Shift between Aria and Pirouette forms along the Consonance scale.",
+  "version": "1.0.0",
+  "has_pck": true,
+  "has_dll": true,
+  "affects_gameplay": true,
+  "dependencies": [
+    {
+      "id": "STS2-RitsuLib",
+      "min_version": "0.6.2"
+    }
+  ],
+  "min_game_version": "0.107.1"
+}

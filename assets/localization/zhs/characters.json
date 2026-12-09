@@ -1,0 +1,16 @@
+{
+  "MELOETTA_MOD_CHARACTER_MELOETTA.title": "美洛耶塔",
+  "MELOETTA_MOD_CHARACTER_MELOETTA.titleObject": "美洛耶塔",
+  "MELOETTA_MOD_CHARACTER_MELOETTA.description": "旋律宝可梦。以音谐刻度在歌声与舞步之间转换，用乐谱宝石引导战斗的走向。",
+  "MELOETTA_MOD_CHARACTER_MELOETTA.pronounObject": "她",
+  "MELOETTA_MOD_CHARACTER_MELOETTA.possessiveAdjective": "她的",
+  "MELOETTA_MOD_CHARACTER_MELOETTA.pronounPossessive": "她的",
+  "MELOETTA_MOD_CHARACTER_MELOETTA.pronounSubject": "她",
+  "MELOETTA_MOD_CHARACTER_MELOETTA.cardsModifierTitle": "美洛耶塔",
+  "MELOETTA_MOD_CHARACTER_MELOETTA.cardsModifierDescription": "美洛耶塔卡牌",
+  "MELOETTA_MOD_CHARACTER_MELOETTA.eventDeathPrevention": "美洛耶塔的旋律不会就此止息。",
+  "MELOETTA_MOD_CHARACTER_MELOETTA.goldMonologue": "金币也会跟着节拍作响。",
+  "MELOETTA_MOD_CHARACTER_MELOETTA.aromaPrinciple": "[sine][color=#7ED7C7]旋律在空气中回旋。[/color][/sine]",
+  "MELOETTA_MOD_CHARACTER_MELOETTA.banter.alive.endTurnPing": "下一小节！",
+  "MELOETTA_MOD_CHARACTER_MELOETTA.banter.dead.endTurnPing": "……"
+}

@@ -1,0 +1,23 @@
+{
+  "MELOETTA_MOD_RELIC_SCORE_GEM.title": "乐谱宝石",
+  "MELOETTA_MOD_RELIC_SCORE_GEM.flavor": "一块记着半页乐谱的宝石，决定旋律的走向。",
+  "MELOETTA_MOD_RELIC_SCORE_GEM.description": "战斗开始时选择[green]升调[/green]或[green]降调[/green]：每回合分别 +5 或 -5 点[green]音谐[/green]。",
+  "MELOETTA_MOD_RELIC_FULL_SCORE_GEM.title": "全谱宝石",
+  "MELOETTA_MOD_RELIC_FULL_SCORE_GEM.flavor": "补全的乐谱在宝石里流转，每一个音都可以被改写。",
+  "MELOETTA_MOD_RELIC_FULL_SCORE_GEM.description": "战斗开始时选择[green]升调[/green]或[green]降调[/green]；每回合自动 ±5 点音谐，并且可以再选择一次 +5 或 -5。",
+  "MELOETTA_MOD_RELIC_NEW_HEADSET.title": "新耳麦",
+  "MELOETTA_MOD_RELIC_NEW_HEADSET.description": "音谐每变化 10 点，额外获得 5 点音谐。",
+  "MELOETTA_MOD_RELIC_NEW_HEADSET.flavor": "听清每一个音符。",
+  "MELOETTA_MOD_RELIC_TRAINER_PASS.title": "训练家之证",
+  "MELOETTA_MOD_RELIC_TRAINER_PASS.description": "每回合可以多使用 1 次支援者。",
+  "MELOETTA_MOD_RELIC_TRAINER_PASS.flavor": "联盟认证的训练家。",
+  "MELOETTA_MOD_RELIC_SLEEP_HAT.title": "精织睡帽",
+  "MELOETTA_MOD_RELIC_SLEEP_HAT.description": "你给予的睡眠层数 +1。",
+  "MELOETTA_MOD_RELIC_SLEEP_HAT.flavor": "柔软得让人立刻入睡。",
+  "MELOETTA_MOD_RELIC_KEYSTONE.title": "钥石",
+  "MELOETTA_MOD_RELIC_KEYSTONE.description": "拾取时，获得 3 张随机的支援者牌。",
+  "MELOETTA_MOD_RELIC_KEYSTONE.flavor": "闪耀着神秘的光芒。",
+  "MELOETTA_MOD_RELIC_SLEEP_SPRAY.title": "睡眠喷雾",
+  "MELOETTA_MOD_RELIC_SLEEP_SPRAY.description": "一名有睡眠效果的敌人死亡时，将等量睡眠转移给一名没有睡眠的敌人。",
+  "MELOETTA_MOD_RELIC_SLEEP_SPRAY.flavor": "轻轻一喷。"
+}

@@ -1,0 +1,14 @@
+{
+  "note": "Battle sprites and UI busts are derived from the official Meloetta artwork.",
+  "license": "Pokemon artwork (c) Nintendo, Creatures Inc., GAME FREAK inc. Non-commercial fan mod.",
+  "sources": {
+    "aria": {
+      "file": "raw_sprites/aria/official.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/648.png"
+    },
+    "pirouette": {
+      "file": "raw_sprites/pirouette/official.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/10018.png"
+    }
+  }
+}

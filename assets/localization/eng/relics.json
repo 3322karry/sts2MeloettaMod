@@ -1,0 +1,23 @@
+{
+  "MELOETTA_MOD_RELIC_SCORE_GEM.title": "Score Gem",
+  "MELOETTA_MOD_RELIC_SCORE_GEM.flavor": "A gem holding half a score, deciding which way the melody flows.",
+  "MELOETTA_MOD_RELIC_SCORE_GEM.description": "At the start of combat, choose [green]Raise[/green] or [green]Lower[/green]: gain +5 or -5 [green]Consonance[/green] each turn.",
+  "MELOETTA_MOD_RELIC_FULL_SCORE_GEM.title": "Full Score Gem",
+  "MELOETTA_MOD_RELIC_FULL_SCORE_GEM.flavor": "The completed score turns within the gem; every note can be rewritten.",
+  "MELOETTA_MOD_RELIC_FULL_SCORE_GEM.description": "At the start of combat, choose [green]Raise[/green] or [green]Lower[/green]. Each turn, gain or lose 5 Consonance automatically, then you may add another +5 or -5.",
+  "MELOETTA_MOD_RELIC_NEW_HEADSET.title": "New Headset",
+  "MELOETTA_MOD_RELIC_NEW_HEADSET.description": "Whenever Consonance changes by 10, gain 5 additional Consonance.",
+  "MELOETTA_MOD_RELIC_NEW_HEADSET.flavor": "Hear every note.",
+  "MELOETTA_MOD_RELIC_TRAINER_PASS.title": "Trainer Pass",
+  "MELOETTA_MOD_RELIC_TRAINER_PASS.description": "You may play 1 additional Supporter each turn.",
+  "MELOETTA_MOD_RELIC_TRAINER_PASS.flavor": "League certified.",
+  "MELOETTA_MOD_RELIC_SLEEP_HAT.title": "Woven Sleep Hat",
+  "MELOETTA_MOD_RELIC_SLEEP_HAT.description": "Sleep you apply is increased by 1.",
+  "MELOETTA_MOD_RELIC_SLEEP_HAT.flavor": "Soft enough to fall asleep instantly.",
+  "MELOETTA_MOD_RELIC_KEYSTONE.title": "Keystone",
+  "MELOETTA_MOD_RELIC_KEYSTONE.description": "On pickup, gain 3 random Supporter cards.",
+  "MELOETTA_MOD_RELIC_KEYSTONE.flavor": "It glows with a mysterious light.",
+  "MELOETTA_MOD_RELIC_SLEEP_SPRAY.title": "Sleep Spray",
+  "MELOETTA_MOD_RELIC_SLEEP_SPRAY.description": "When a sleeping enemy dies, transfer its Sleep to a random enemy without Sleep.",
+  "MELOETTA_MOD_RELIC_SLEEP_SPRAY.flavor": "Just one spray."
+}

@@ -1,0 +1,16 @@
+{
+  "MELOETTA_MOD_EVENT_JIRACHI.title": "Jirachi",
+  "MELOETTA_MOD_EVENT_JIRACHI.pages.INITIAL.description": "\"Waa~ Meloetta? What are you doing here? ... Oh, you must be sightseeing. So, do you want to make a wish?\"",
+  "MELOETTA_MOD_EVENT_JIRACHI.pages.INITIAL.options.TAKE_CARD": "Gain 1 card reward",
+  "MELOETTA_MOD_EVENT_JIRACHI.pages.INITIAL.options.TAKE_RELIC": "Gain 1 exclusive relic and add an Injury to your deck",
+  "MELOETTA_MOD_EVENT_JIRACHI.pages.INITIAL.options.TAKE_GOLD": "Gain 100 Gold and lose 3 HP",
+  "MELOETTA_MOD_EVENT_POKEMON_DAYCARE.title": "Pokémon Daycare",
+  "MELOETTA_MOD_EVENT_POKEMON_DAYCARE.pages.INITIAL.description": "The daycare couple is looking after Pokémon Eggs. They offer to take care of one of your cards.",
+  "MELOETTA_MOD_EVENT_POKEMON_DAYCARE.pages.INITIAL.options.TAKE_EGG": "Give a card Glam 2",
+  "MELOETTA_MOD_EVENT_POKEMON_DAYCARE.pages.INITIAL.options.TAKE_STONE": "Upgrade 2 cards",
+  "MELOETTA_MOD_EVENT_POKEMON_DAYCARE.pages.INITIAL.options.TAKE_BAG": "Pay 100 Gold to gain 3 exclusive relics",
+  "MELOETTA_MOD_EVENT_BATTLE_FACTORY.title": "Battle Factory",
+  "MELOETTA_MOD_EVENT_BATTLE_FACTORY.pages.INITIAL.description": "\"The Battle Factory Spire Branch opens today!\" A clean building appears, and clerks wave you over. Want to take a look?",
+  "MELOETTA_MOD_EVENT_BATTLE_FACTORY.pages.INITIAL.options.ENTER": "Go and battle",
+  "MELOETTA_MOD_EVENT_BATTLE_FACTORY.pages.INITIAL.options.LEAVE": "Leave and gain 20 Gold"
+}

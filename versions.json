@@ -1,0 +1,40 @@
+{
+  "0.107.1": {
+    "display": "v0.9.00.107.1dev",
+    "semver": "0.9.0+107.1.dev",
+    "libs": "libs",
+    "ritsu": "libs/ritsu",
+    "status": "available"
+  },
+  "0.111.0": {
+    "display": "v0.9.00.111.0dev",
+    "semver": "0.9.0+111.0.dev",
+    "libs": "libs/game/0.111.0",
+    "ritsu": "libs/ritsu-0.111.0",
+    "status": "needs-game-libs"
+  },
+  "0.111.1": {
+    "display": "v1.0.00.111.1",
+    "semver": "1.0.0+111.1",
+    "libs": "libs/game/0.111.1",
+    "ritsu": "libs/ritsu-0.111.1",
+    "status": "available",
+    "api": "0.111.0",
+    "name": "Meloetta Mod",
+    "description": "A Slay the Spire 2 mod featuring Meloetta, the Melody Pokemon. Build a deck from Meloetta's own card pool, shift between Aria and Pirouette forms along the Consonance scale, and unlock custom relics and powers. Requires RitsuLib."
+  },
+  "0.113.0": {
+    "display": "v0.9.00.113.0devbeta",
+    "semver": "0.9.0+113.0.devbeta",
+    "libs": "libs/game/0.113.0",
+    "ritsu": "libs/ritsu-0.113.0",
+    "status": "available"
+  },
+  "0.114.0": {
+    "display": "v1.0.00.114.0",
+    "semver": "1.0.0+114.0",
+    "libs": "libs/game/0.114.0",
+    "ritsu": "libs/ritsu-0.114.0",
+    "status": "available"
+  }
+}

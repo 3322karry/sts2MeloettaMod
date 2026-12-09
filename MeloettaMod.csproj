@@ -1,0 +1,62 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <LangVersion>13</LangVersion>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AssemblyName>MeloettaMod</AssemblyName>
+    <RootNamespace>MeloettaMod</RootNamespace>
+    <GenerateDocumentationFile>false</GenerateDocumentationFile>
+    <CopyLocalLockFileAssemblies>true</CopyLocalLockFileAssemblies>
+    <Sts2Dir>D:\SteamLibrary\steamapps\common\Slay the Spire 2</Sts2Dir>
+    <!-- 反编译源码 / 参考目录不参与编译 -->
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <!-- 多游戏版本并行构建：0.107.1 / 0.111.0 / 0.113.0 / 0.114.0 -->
+    <GameVersion Condition="'$(GameVersion)' == ''">0.107.1</GameVersion>
+    <GameLibDir Condition="'$(GameLibDir)' == ''">libs</GameLibDir>
+    <ModVersion Condition="'$(ModVersion)' == ''">0.9.00.107.1dev</ModVersion>
+    <DefineConstants Condition="'$(GameVersion)' == '0.111.0'">$(DefineConstants);GAME_111</DefineConstants>
+    <!-- GAME_113 marks the 0.113-or-later API surface (6-arg damage hooks, CardPlay parameters) -->
+    <DefineConstants Condition="'$(GameVersion)' == '0.113.0' OR '$(GameVersion)' == '0.114.0'">$(DefineConstants);GAME_113</DefineConstants>
+    <DefineConstants Condition="'$(GameVersion)' == '0.114.0'">$(DefineConstants);GAME_114</DefineConstants>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Reference Include="sts2">
+      <HintPath>$(GameLibDir)\sts2.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="0Harmony">
+      <HintPath>$(GameLibDir)\0Harmony.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="GodotSharp">
+      <HintPath>$(GameLibDir)\GodotSharp.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="SmartFormat">
+      <HintPath>$(GameLibDir)\SmartFormat.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+  </ItemGroup>
+
+  <!-- RitsuLib 框架引用：默认 libs/ritsu；新版本用 -p:RitsuLibDir=libs/ritsu-<版本> 覆盖 -->
+  <Import Project="$(RitsuLibDir)\RitsuLib.References.props" Condition="'$(RitsuLibDir)' != ''" />
+  <Import Project="libs\ritsu\RitsuLib.References.props" Condition="'$(RitsuLibDir)' == ''" />
+
+  <ItemGroup>
+    <Compile Include="mod_src\**\*.cs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Include="assets\**" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+
+  <!-- 默认不自动部署；发布时显式 -p:DeployToGame=true 或走 tools/deploy.py -->
+  <Target Name="CopyModToGame" AfterTargets="Build" Condition="'$(DeployToGame)' == 'true'">
+    <Copy SourceFiles="$(OutputPath)$(AssemblyName).dll" DestinationFolder="$(Sts2Dir)/mods/$(AssemblyName)/" />
+    <Copy SourceFiles="$(AssemblyName).json" DestinationFolder="$(Sts2Dir)/mods/$(AssemblyName)/" />
+  </Target>
+
+</Project>

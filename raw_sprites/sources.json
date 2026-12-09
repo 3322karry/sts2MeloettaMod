@@ -1,0 +1,191 @@
+{
+  "dataset": "https://github.com/PokeAPI/sprites",
+  "species": {
+    "aria": 648,
+    "pirouette": 10018
+  },
+  "license": "Pokemon sprites / artwork (c) Nintendo, Creatures Inc., GAME FREAK inc. Downloaded from the PokeAPI/sprites dataset for a non-commercial fan mod. Pokemon and Meloetta are trademarks of their respective owners.",
+  "files": [
+    {
+      "form": "aria",
+      "name": "front",
+      "file": "raw_sprites/aria/front.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/648.png",
+      "bytes": 727,
+      "sha256": "683048f2e597397bb2f5cc98c799c3775880d3d56efb9f28db08b4122c895615",
+      "downloaded_now": true
+    },
+    {
+      "form": "aria",
+      "name": "back",
+      "file": "raw_sprites/aria/back.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/back/648.png",
+      "bytes": 605,
+      "sha256": "41eb4cb7fcdb8be5797981fed2f26cc4cb028d24526ce74f3890939036fa55b4",
+      "downloaded_now": true
+    },
+    {
+      "form": "aria",
+      "name": "shiny",
+      "file": "raw_sprites/aria/shiny.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/648.png",
+      "bytes": 725,
+      "sha256": "cedd17bb62e76daeac3600327a4a985183b00a8f16e1c39dc85400fbd89bdb38",
+      "downloaded_now": true
+    },
+    {
+      "form": "aria",
+      "name": "official",
+      "file": "raw_sprites/aria/official.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/648.png",
+      "bytes": 134067,
+      "sha256": "c87ecc732330924e05c2e531c15dd87d1fba61368c93f0cc5dc6d810bcf9c07a",
+      "downloaded_now": true
+    },
+    {
+      "form": "aria",
+      "name": "official_shiny",
+      "file": "raw_sprites/aria/official_shiny.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/648.png",
+      "bytes": 137425,
+      "sha256": "8b7192ab879ed2896e2ce3d37e84079b47c74baf621199754aadfb96efb7b600",
+      "downloaded_now": true
+    },
+    {
+      "form": "aria",
+      "name": "home",
+      "file": "raw_sprites/aria/home.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/home/648.png",
+      "bytes": 98568,
+      "sha256": "40e4feb2d8049e6431fe830b1b5d48f76af3eca2fd54d0d5e6305c0e6ca6073c",
+      "downloaded_now": true
+    },
+    {
+      "form": "aria",
+      "name": "home_shiny",
+      "file": "raw_sprites/aria/home_shiny.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/home/shiny/648.png",
+      "bytes": 98398,
+      "sha256": "2a775931af4c6d90a0584238b50db75697f5bdb53ae3730270d4eefaaeae351f",
+      "downloaded_now": true
+    },
+    {
+      "form": "aria",
+      "name": "showdown",
+      "file": "raw_sprites/aria/showdown.gif",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/648.gif",
+      "bytes": 27485,
+      "sha256": "b65398835461916612d7988c964664f575913132466f8163577bdb761c2f7284",
+      "downloaded_now": true
+    },
+    {
+      "form": "aria",
+      "name": "gen5_anim",
+      "file": "raw_sprites/aria/gen5_anim.gif",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/648.gif",
+      "bytes": 86664,
+      "sha256": "b07f9c6df32f0fc4595fa8f32db297e05ae3f25f37dd0d113b914b265d91e424",
+      "downloaded_now": true
+    },
+    {
+      "form": "aria",
+      "name": "gen5_anim_shiny",
+      "file": "raw_sprites/aria/gen5_anim_shiny.gif",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/shiny/648.gif",
+      "bytes": 86664,
+      "sha256": "b4d5c4316e94a7444a31b9760e46a96beb4aa6cc9ac2a735088f7f15e12d35f2",
+      "downloaded_now": true
+    },
+    {
+      "form": "pirouette",
+      "name": "front",
+      "file": "raw_sprites/pirouette/front.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10018.png",
+      "bytes": 800,
+      "sha256": "dbb873c5f4d32027db3749c8e7b77d79d7571a14734250cade279e7ab2a15caf",
+      "downloaded_now": true
+    },
+    {
+      "form": "pirouette",
+      "name": "back",
+      "file": "raw_sprites/pirouette/back.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/back/10018.png",
+      "bytes": 709,
+      "sha256": "4fbe5888c5afef99e26f39089c384278c03879cd2f45923434998d3376e670fb",
+      "downloaded_now": true
+    },
+    {
+      "form": "pirouette",
+      "name": "shiny",
+      "file": "raw_sprites/pirouette/shiny.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10018.png",
+      "bytes": 800,
+      "sha256": "25091284a9ec44149943292dc7b9554319b51e43898dbcb249a84b1a8865a7e3",
+      "downloaded_now": true
+    },
+    {
+      "form": "pirouette",
+      "name": "official",
+      "file": "raw_sprites/pirouette/official.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/10018.png",
+      "bytes": 110443,
+      "sha256": "b142f0a9f7fe2baecae806378bd1eb0ae111b1a9dd335ad02abb8e0edc02904a",
+      "downloaded_now": true
+    },
+    {
+      "form": "pirouette",
+      "name": "official_shiny",
+      "file": "raw_sprites/pirouette/official_shiny.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/10018.png",
+      "bytes": 104526,
+      "sha256": "9ad5e6afce9bcc972b42380569e21de3aaccbfaafb98fab40077403e235eead0",
+      "downloaded_now": true
+    },
+    {
+      "form": "pirouette",
+      "name": "home",
+      "file": "raw_sprites/pirouette/home.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/home/10018.png",
+      "bytes": 84282,
+      "sha256": "ee7a94de28fa5cc2e9f453b456c69c730e2bf2e78c8352cf47e2d0a0627a4cc6",
+      "downloaded_now": true
+    },
+    {
+      "form": "pirouette",
+      "name": "home_shiny",
+      "file": "raw_sprites/pirouette/home_shiny.png",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/home/shiny/10018.png",
+      "bytes": 83298,
+      "sha256": "686c3c3aa531f712d0452b69af012202cfe938a41d9a7e705ec19a306c247131",
+      "downloaded_now": true
+    },
+    {
+      "form": "pirouette",
+      "name": "showdown",
+      "file": "raw_sprites/pirouette/showdown.gif",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/10018.gif",
+      "bytes": 37420,
+      "sha256": "f4c3d9c3c1f4ffb3c58df3821551906bfefe40ccfdd679ad105572afd10dff5a",
+      "downloaded_now": true
+    },
+    {
+      "form": "pirouette",
+      "name": "gen5_anim",
+      "file": "raw_sprites/pirouette/gen5_anim.gif",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/10018.gif",
+      "bytes": 73380,
+      "sha256": "e9422130cf76f485c979b0fe0baeb8c1f026ee34b830d6bd769f9dc2a036b5cb",
+      "downloaded_now": true
+    },
+    {
+      "form": "pirouette",
+      "name": "gen5_anim_shiny",
+      "file": "raw_sprites/pirouette/gen5_anim_shiny.gif",
+      "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/shiny/10018.gif",
+      "bytes": 73380,
+      "sha256": "8c8c0b82f01b0fadaadee473c36f13707249bd22671bc37c522f902674c12b05",
+      "downloaded_now": true
+    }
+  ],
+  "failures": []
+}

@@ -1,0 +1,16 @@
+bin/
+obj/
+build/
+.godot/
+*.user
+*.suo
+.vs/
+.idea/
+dist/
+libs/
+build/
+bin/
+obj/
+raw_sprites/card-ai/
+assets/images/**/*.tres
+assets/icons/**/*.tres

@@ -1,0 +1,16 @@
+{
+  "MELOETTA_MOD_EVENT_JIRACHI.title": "基拉祈",
+  "MELOETTA_MOD_EVENT_JIRACHI.pages.INITIAL.description": "“呜啊~欸美洛耶塔？你怎么在这里？……哦应该是来旅游的吧，那么，想向我许愿吗？”",
+  "MELOETTA_MOD_EVENT_JIRACHI.pages.INITIAL.options.TAKE_CARD": "获得 1 组卡牌奖励",
+  "MELOETTA_MOD_EVENT_JIRACHI.pages.INITIAL.options.TAKE_RELIC": "获得 1 件专属遗物，并将一张「受伤」加入牌组",
+  "MELOETTA_MOD_EVENT_JIRACHI.pages.INITIAL.options.TAKE_GOLD": "获得 100 金币，失去 3 点生命",
+  "MELOETTA_MOD_EVENT_POKEMON_DAYCARE.title": "宝可梦培育屋",
+  "MELOETTA_MOD_EVENT_POKEMON_DAYCARE.pages.INITIAL.description": "培育屋的夫妇正在照看宝可梦蛋。他们愿意帮你照看一张牌。",
+  "MELOETTA_MOD_EVENT_POKEMON_DAYCARE.pages.INITIAL.options.TAKE_EGG": "让一张牌获得「华彩 2」",
+  "MELOETTA_MOD_EVENT_POKEMON_DAYCARE.pages.INITIAL.options.TAKE_STONE": "升级 2 张牌",
+  "MELOETTA_MOD_EVENT_POKEMON_DAYCARE.pages.INITIAL.options.TAKE_BAG": "支付 100 金币，获得 3 件专属遗物",
+  "MELOETTA_MOD_EVENT_BATTLE_FACTORY.title": "对战工厂",
+  "MELOETTA_MOD_EVENT_BATTLE_FACTORY.pages.INITIAL.description": "“对战工厂尖塔分厂今天开张！”眼前出现了一个装修简洁的建筑物，几个柜员也招呼你过来，要去看看吗？",
+  "MELOETTA_MOD_EVENT_BATTLE_FACTORY.pages.INITIAL.options.ENTER": "去，开始对战",
+  "MELOETTA_MOD_EVENT_BATTLE_FACTORY.pages.INITIAL.options.LEAVE": "离开，获得 20 金币"
+}

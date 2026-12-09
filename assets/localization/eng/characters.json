@@ -1,0 +1,16 @@
+{
+  "MELOETTA_MOD_CHARACTER_MELOETTA.title": "Meloetta",
+  "MELOETTA_MOD_CHARACTER_MELOETTA.titleObject": "Meloetta",
+  "MELOETTA_MOD_CHARACTER_MELOETTA.description": "The Melody Pokemon. Shifts between Aria and Pirouette forms along the Consonance scale, guided by a score gem.",
+  "MELOETTA_MOD_CHARACTER_MELOETTA.pronounObject": "her",
+  "MELOETTA_MOD_CHARACTER_MELOETTA.possessiveAdjective": "her",
+  "MELOETTA_MOD_CHARACTER_MELOETTA.pronounPossessive": "hers",
+  "MELOETTA_MOD_CHARACTER_MELOETTA.pronounSubject": "she",
+  "MELOETTA_MOD_CHARACTER_MELOETTA.cardsModifierTitle": "Meloetta",
+  "MELOETTA_MOD_CHARACTER_MELOETTA.cardsModifierDescription": "Meloetta cards",
+  "MELOETTA_MOD_CHARACTER_MELOETTA.eventDeathPrevention": "Meloetta's melody will not end here.",
+  "MELOETTA_MOD_CHARACTER_MELOETTA.goldMonologue": "Even the coins keep the beat.",
+  "MELOETTA_MOD_CHARACTER_MELOETTA.aromaPrinciple": "[sine][color=#7ED7C7]A melody circles in the air.[/color][/sine]",
+  "MELOETTA_MOD_CHARACTER_MELOETTA.banter.alive.endTurnPing": "Next measure!",
+  "MELOETTA_MOD_CHARACTER_MELOETTA.banter.dead.endTurnPing": "..."
+}
