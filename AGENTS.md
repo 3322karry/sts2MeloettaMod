@@ -379,3 +379,136 @@ python -X utf8 tools/build_version.py --all      # 已备齐的版本全部构�
 - **发布**：Steam 工坊新增正式条目 **`3851702298`**「Meloetta Mod - 美洛耶塔模组」（`minBranch/maxBranch=public`）；
   Beta 条目 `3851648904`「Meloetta Mod (Beta)」保持 0.114 不动。
 - **注意**：`versions.json` 的 `0.111.0` 条目仍是 `needs-game-libs`（无 `libs/game/0.111.0`），`--all` 会 SKIP，不影响 0.111.1。
+
+---
+
+## 10. 会话交接记录（2026-12-11）
+
+> 给下一个接手的 agent：这一节是 2026-12-06 ~ 2026-12-11 这一轮工作的完整状态，
+> 读完 §1~§9 后再看这里，能直接知道「现在在哪、哪些已验证、下一步做什么」。
+
+### 10.1 当前身份与发布物
+
+| 项 | 值 |
+| --- | --- |
+| Mod id / 程序集 / pck | `MeloettaMod` |
+| 显示版本 | `v1.0.00.114.0`（`ModInfo.Version`，名称 `Meloetta Mod (Beta)`） |
+| manifest version | `1.0.0+114.0`（SemVer，加载器要求） |
+| 目标游戏 | 0.114.0（另有 0.111.1 public 构建） |
+| 依赖 | RitsuLib 0.6.2+ |
+| 构建工具 | `tools/build_version.py --version 0.114.0` |
+
+Steam 工坊：
+
+| 条目 | 内容 |
+| --- | --- |
+| `3851648904` | Meloetta Mod (Beta) 0.114.0，依赖已勾 RitsuLib `3747602295` |
+| `3851702298` | Meloetta Mod 0.111.1 public，**依赖勾选仍超时未生效** |
+| `3851821591` | 东尼算法兼容 Meloetta Auto-Anthonyology 0.1.3，依赖 RitsuLib + 东尼算法 `3786611028` + Meloetta Beta |
+| `3851647561` | 首次上传失败留下的空条目，建议手动删除 |
+
+GitHub：
+
+| 项 | 值 |
+| --- | --- |
+| 仓库 | `https://github.com/3322karry/sts2MeloettaMod` |
+| 分支 | `main`（本地 init 默认是 master，已 `git branch -M main`） |
+| 最新提交 | `58b6845 docs: wiki source + reflection 2026-12-06` |
+| Tag | `v1.0.00.114.0` |
+| Release | `https://github.com/3322karry/sts2MeloettaMod/releases/tag/v1.0.00.114.0`（prerelease），资产 dll 324 KB / json 529 B / pck 381 MB |
+| Wiki | **未初始化**：`.wiki.git` 不存在，需网页先建首页，之后跑 `tools/push_wiki.ps1` |
+
+### 10.2 本地 git 与 GitHub API 的关键坑
+
+- 本机 git 凭据分**两条**：`host=github.com` 的能 push 但调 REST API 一律 401；
+  `url=https://github.com/3322karry/sts2CalyrexMod.git` 那条的 token 才能建 Release / 上传资产。
+  取法：`"url=https://github.com/3322karry/sts2CalyrexMod.git`n`n" | git credential fill`。
+- Release 脚本：`tools/create_release.ps1 -Token <pat> -Prerelease`，会建 release 并上传
+  `dist/0.114.0` 的 dll/json/pck 三个资产。
+- 免费仓库单文件 <100 MB 的告警不适用于 Release 资产；pck 381 MB 可正常上传（约几分钟）。
+
+### 10.3 美术现状（本轮大改）
+
+- **卡面：全部改回程序化几何图案**，不再用 AI 图。
+  - 生成器 `tools/build_geometric_art.py --preview`：按卡名 hash 生成 192×192，攻击/技能/能力三套配色，
+    中央音符徽记；覆盖 98 个非官方卡（含 Token），13 张官方人物卡保持官方美术。
+  - 预览 `build/geometric-preview.png`。
+- **能量图标几何化**：`energy_meloetta`（青绿正三角）、`energy_aria`（正三角）、
+  `energy_pirouette`（橙色倒三角）、`energy_icon_24`（24px 富文本版），均由同一脚本生成。
+- **角色选择背景**：用户提供的官方双形态原画 2560×1200 →
+  `assets/images/character/meloetta_select_bg.png/.tres` + `assets/scenes/meloetta_select_bg.tscn`，
+  由 `Meloetta.AssetProfile.Ui.CharacterSelectBgPath` 引用；`tools/deploy.py` 已 stage `assets/scenes/*.tscn`。
+- **封面**：`tools/build_cover.py` 生成 `assets/images/cover/meloetta_cover.png`（1024×576，双形态 + 标题 + Beta）
+  与 `mod_image.png`（512×512，已复制进游戏 mod 目录）。
+- **被放弃的 AI 图**：`tools/generate_ai_card_art.py` 仍在（走 image-mcp CLI），
+  1024² 原图留在 `raw_sprites/card-ai/`，只作留档；`raw_sprites/card-ai/sources.json` 记录 78 张的来源。
+  放弃原因：① 提示词没写角色特征，画面不「美洛耶塔」；② OpenRouter 402 无额度、Comfly 额度耗尽（剩 ฿0.138，单张 ฿0.15）。
+  若以后重启 AI 图：给 OpenRouter 充值后 `--provider openrouter --model nano-banana-2.1`；
+  **沙箱下不要用 `capture_output=True` 抓 CLI 输出**（管道会阻塞），脚本已改为重定向文件。
+
+### 10.4 东尼算法兼容（独立仓库级项目）
+
+- 路径 `D:\vibeprograms\sts2MeloettaAutoAnthony`，id `MeloettaAutoAnthony`，版本 0.1.3。
+- 组件包：profile `meloetta:autoanthony`；**110 条 recipe 覆盖全部 110 个 CardModel**，0 个 manual 占位；
+  87 条由源码 `DamageVar/BlockVar/IntVar/PowerCmd` 自动结构化，23 条用专用 opcode 人工拆分
+  （其中 8 条为近似实现，清单见该仓库 README）。
+- 12 个自定义 opcode：`meloetta_strike/block/draw/consonance/sleep/form/supporter/energy/heal/power/power_bridge/token`。
+- **专属能力与衍生牌的文本必须写清效果**（用户明确要求）：`MeloettaComponents.PowerTexts/TokenTexts` 里逐条维护，
+  例如「获得王者之证：每次造成伤害时，5% 概率击晕目标。」；新增能力时记得同步中英两处。
+- 随机卡接管**跟随东尼算法本体设置**：`ComponentRunSettingsApi`（联机用 `TryResolveMultiplayer` 回退 `Local`），
+  `Enabled`/`AddGeneratedCards` 关闭则保持原版卡池，`PreserveOriginalCards` 时与原版卡共存；
+  卡池替换打在 `Meloetta.get_CardPool` postfix，开局钩子 `RunManager.RunStarted`，种子取 `RunState.Rng.StringSeed`。
+- **组件 API 三条硬约束（踩过）**：
+  1. 自定义估值必须返回**正数**；≤0 会抛 `Custom valuation ... returned non-positive value`，
+     并让其它角色（观者/蕾冠王）整池生成重试 8 次后回退。负向语义用 `NegativeLinearValuePerUnit` 声明。
+  2. 组件身份按结构算，`NumericTextSchema.Family` 会抹掉 Template 里的数字 →
+     semanticId/Template **不能带数值后缀**，否则报 `Localization references unknown component`。
+  3. `atom.ChineseText` 必须是**渲染后的成品文本**，本地化模板带 `[[amount]]`/`[[turns]]` 占位符，
+     两者渲染不一致会报 `does not render its component's base Chinese text`。
+- 构建：`dotnet build MeloettaAutoAnthony.csproj -c Release` → `python tools/pack.py` → `install.ps1`。
+  验证：启动日志出现 `component package registered (profile=meloetta:autoanthony)` 即注册通过。
+
+### 10.5 本轮实机验证到的 / 没验证到的
+
+已实机（0.114.0）：
+
+- `Meloetta Mod (Beta) v1.0.00.114.0 loaded` + `Applied 147 deferred registration step(s); 0 failed`
+- 角色选择背景资源随 pck 加载，无 `res://MeloettaMod` 资源报错
+- 适配模组注册成功（上面那行日志）
+
+**未验证**（下一个 agent 优先）：
+
+1. 进入一局美洛耶塔，确认东尼算法随机卡池是否生效（日志 `installed generated pool: seed=…, cards=24`）
+2. 几何卡面 / 能量图标 / 角色选择背景的目视效果
+3. 一旋击链路在 0.114 下的实战（此前 0.113 有「打出后卡住」，已按 §3.8 修复但未复测）
+4. 正式工坊条目依赖勾选（需重试上传）
+5. Wiki 推送（需先在 GitHub 网页建首页）
+
+### 10.6 常用命令
+
+```powershell
+cd D:\vibeprograms\sts2MeloettaMod
+python -X utf8 tools/build_geometric_art.py --preview   # 几何卡面 + 能量图标
+python -X utf8 tools/build_cover.py                     # 封面 + 缩略图
+python -X utf8 tools/gen_tres.py                        # png -> tres（约 100 个）
+python -X utf8 tools/build_version.py --version 0.114.0 # 编译 + 打包到 dist
+python -X utf8 tools/verify_package.py                  # 离线一致性检查
+Copy-Item dist\0.114.0\MeloettaMod.* '<游戏>\mods\MeloettaMod\' -Force   # 部署（游戏须关闭）
+
+# 工坊上传
+cd D:\vibeprograms\ModUploader-win-x64
+.\ModUploader.exe upload -w .\sts2MeloettaMod            # Beta 条目 3851648904
+.\ModUploader.exe upload -w .\sts2MeloettaAutoAnthony    # 兼容包 3851821591
+
+# GitHub Release（需要能调 API 的 token）
+$t = ("url=https://github.com/3322karry/sts2CalyrexMod.git`n`n" | git credential fill | Select-String 'password=') -replace 'password=',''
+pwsh -File tools\create_release.ps1 -Token $t -Prerelease
+```
+
+### 10.7 第三方问题（不是本模组的 bug）
+
+- `DanmakuSpire` 调用了 0.114 已移除的 `MerchantInventory.get_AllEntries()`，打开商店时抛
+  `MissingMethodException` → 商店不弹出（软锁）。处置：禁用或等作者更新。
+- `CouchCoop` 调 `NHotkeyManager.RemoveHotkeyPressedBinding` 同样在 0.114 上抛 `MissingMethodException`。
+- `MeloettaAutoAnthony` 曾被报「缺少手工卡名拆分：MeloettaAlicia」——那是旧版 0.1.2 之前的适配包问题，
+  当前 0.1.3 已修复；若复现，检查 `AutoAnthonyWatcher` 一类的第三方适配器是否持有旧引用。
