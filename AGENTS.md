@@ -520,7 +520,7 @@ pwsh -File tools\create_release.ps1 -Token $t -Prerelease
 - 本轮完成 `v1.0.00.111.1`（STS2 v0.111.1 public）的 Steam + GitHub 发布；完整工作区级记录见 `D:\vibeprograms\AGENTS.md`。
 - GitHub：分支 `public-0.111` @ `184be36`；tag `v1.0.00.111.1`；Release id `475389447`，三资产 digest：
   dll `1ACA5199…7CA8A`（324,096 B）、pck `C72B8746…1A272`（399,557,724 B）、json `3549DC52…0CA4E`（615 B）。
-- 本机仓库：`main @ c19bed4`（clean）；`public-0.111` 未在本地 checkout。切换：`git fetch origin && git switch public-0.111`。
+- 本机仓库：`main`（clean，HEAD 见 `git log -1`）；`public-0.111` 未在本地 checkout。切换：`git fetch origin && git switch public-0.111`。
 - public 工坊条目 `3851702298` 的 RitsuLib 依赖勾选上传时超时未生效；`3851647561` 是首次上传失败留下的空条目；Beta 条目 `3851648904` 的分支元数据待收尾（详见根 AGENTS §7）。
 - 实机验证范围：加载 + 147 项注册 0 失败 + 角色选择；**战斗内音谐/形态/卡牌逐张未测**，优先补。
 - §10 是 0.114 Beta / AutoAnthony 的详细交接；本节是其 public 正式版的补充，两者结合读。
