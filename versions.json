@@ -43,6 +43,7 @@
     "libs": "libs/game/0.115.0",
     "ritsu": "libs/ritsu-0.115.0",
     "status": "available",
-    "api": "0.114.0"
+    "api": "0.115.0",
+    "ritsuCompat": "0.114.0"
   }
 }

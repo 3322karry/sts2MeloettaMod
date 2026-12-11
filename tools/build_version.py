@@ -77,7 +77,7 @@ def build(version: str, spec: dict) -> bool:
         f"-p:ModVersion={spec['display']}",
         f"-p:GameLibDir={ROOT / spec['libs']}",
         f"-p:RitsuLibDir={ROOT / spec['ritsu']}",
-        f"-p:RitsuLibReferenceTarget={api}",
+        f"-p:RitsuLibReferenceTarget={spec.get('ritsuCompat', api)}",
         f"-p:OutputPath={out / 'bin'}",
         f"-p:BaseIntermediateOutputPath={out / 'obj'}/",
         f"-p:IntermediateOutputPath={out / 'obj' / 'Release' / 'net9.0'}/",

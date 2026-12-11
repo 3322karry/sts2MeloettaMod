@@ -20,6 +20,7 @@
     <!-- GAME_113 marks the 0.113-or-later API surface (6-arg damage hooks, CardPlay parameters) -->
     <DefineConstants Condition="'$(GameVersion)' == '0.113.0' OR '$(GameVersion)' == '0.114.0'">$(DefineConstants);GAME_113</DefineConstants>
     <DefineConstants Condition="'$(GameVersion)' == '0.114.0'">$(DefineConstants);GAME_114</DefineConstants>
+    <DefineConstants Condition="'$(GameVersion)' == '0.115.0'">$(DefineConstants);GAME_113;GAME_114;GAME_115</DefineConstants>
   </PropertyGroup>
 
   <ItemGroup>
