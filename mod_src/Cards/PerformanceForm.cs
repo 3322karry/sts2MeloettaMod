@@ -22,6 +22,8 @@ public sealed class PerformanceForm : ModCardTemplate
         PortraitPath = "res://MeloettaMod/images/cards/performance_form.tres",
     };
 
+    public override IEnumerable<CardKeyword> CanonicalKeywords => IsUpgraded ? new CardKeyword[0] : new[] { CardKeyword.Ethereal };
+
     protected override IEnumerable<IHoverTip> AdditionalHoverTips
     {
         get { yield return HoverTipFactory.FromPower<PerformanceFormPower>(); }

@@ -11,7 +11,7 @@ using MeloettaMod.Powers;
 
 namespace MeloettaMod.Cards;
 
-/// <summary>飞云市：固有；获得 16 格挡，再获得当前音谐对 10（升级 15）取余的格挡。</summary>
+/// <summary>飞云市：保留；获得 16 格挡，再获得当前音谐对 10（升级 15）取余的格挡。</summary>
 public sealed class FlyingCloudCity : ModCardTemplate
 {
     public FlyingCloudCity() : base(2, CardType.Skill, CardRarity.Uncommon, TargetType.Self)
@@ -32,7 +32,7 @@ public sealed class FlyingCloudCity : ModCardTemplate
         }
     }
 
-    public override IEnumerable<CardKeyword> CanonicalKeywords => new[] { CardKeyword.Innate };
+    public override IEnumerable<CardKeyword> CanonicalKeywords => new[] { CardKeyword.Retain };
 
     protected override async Task OnPlay(PlayerChoiceContext choiceContext, CardPlay cardPlay)
     {

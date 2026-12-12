@@ -13,7 +13,7 @@ namespace MeloettaMod.Cards;
 
 public sealed class Comfort : ModCardTemplate
 {
-    public Comfort() : base(2, CardType.Skill, CardRarity.Common, TargetType.AnyAlly) { }
+    public Comfort() : base(2, CardType.Skill, CardRarity.Token, TargetType.AnyAlly) { }
 
     public override CardPoolModel Pool => ModelDb.CardPool<CardPools.MeloettaCardPool>();
 

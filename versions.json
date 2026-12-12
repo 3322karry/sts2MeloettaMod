@@ -38,8 +38,8 @@
     "status": "available"
   },
   "0.115.0": {
-    "display": "v1.0.01.115.0",
-    "semver": "1.0.1+115.0",
+    "display": "v1.0.02.115.0",
+    "semver": "1.0.2+115.0",
     "libs": "libs/game/0.115.0",
     "ritsu": "libs/ritsu-0.115.0",
     "status": "available",

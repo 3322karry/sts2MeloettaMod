@@ -12,7 +12,7 @@ namespace MeloettaMod.Cards;
 
 public sealed class Disbelief : ModCardTemplate
 {
-    public Disbelief() : base(2, CardType.Skill, CardRarity.Uncommon, TargetType.AnyAlly) { }
+    public Disbelief() : base(2, CardType.Skill, CardRarity.Token, TargetType.AnyAlly) { }
 
     public override CardPoolModel Pool => ModelDb.CardPool<CardPools.MeloettaCardPool>();
 

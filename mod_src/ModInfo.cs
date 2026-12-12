@@ -13,7 +13,7 @@ public static class ModInfo
 
 #if GAME_115
     public const string GameVersion = "0.115.0";
-    public const string Version = "v1.0.01.115.0";
+    public const string Version = "v1.0.02.115.0";
 #elif GAME_114
     public const string GameVersion = "0.114.0";
     public const string Version = "v1.0.00.114.0";
