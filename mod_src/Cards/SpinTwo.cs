@@ -28,6 +28,8 @@ public sealed class SpinTwo : ModCardTemplate
 
     public override CardPoolModel Pool => ModelDb.CardPool<MegaCrit.Sts2.Core.Models.CardPools.ColorlessCardPool>();
 
+    public override IEnumerable<CardKeyword> CanonicalKeywords => new[] { CardKeyword.Exhaust };
+
     public override CardAssetProfile AssetProfile => new()
     {
         PortraitPath = "res://MeloettaMod/images/cards/spin_two.tres",

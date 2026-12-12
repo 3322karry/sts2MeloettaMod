@@ -14,8 +14,8 @@
     "status": "needs-game-libs"
   },
   "0.111.1": {
-    "display": "v1.0.00.111.1",
-    "semver": "1.0.0+111.1",
+    "display": "v1.0.01.111.1",
+    "semver": "1.0.1+111.1",
     "libs": "libs/game/0.111.1",
     "ritsu": "libs/ritsu-0.111.1",
     "status": "available",

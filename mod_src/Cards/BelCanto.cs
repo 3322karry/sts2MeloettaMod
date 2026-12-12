@@ -13,7 +13,7 @@ namespace MeloettaMod.Cards;
 
 public sealed class BelCanto : ModCardTemplate
 {
-    public BelCanto() : base(1, CardType.Power, CardRarity.Uncommon, TargetType.AnyAlly) { }
+    public BelCanto() : base(1, CardType.Power, CardRarity.Token, TargetType.AnyAlly) { }
 
     public override CardPoolModel Pool => ModelDb.CardPool<CardPools.MeloettaCardPool>();
 
